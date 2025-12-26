@@ -19,6 +19,7 @@ class BasePPORunnerCfg(RslRlOnPolicyRunnerCfg):
         actor_hidden_dims=[512, 256, 128],
         critic_hidden_dims=[512, 256, 128],
         activation="elu",
+        noise_std_type="log", #change here can fix std <0 bug
     )
     algorithm = RslRlPpoAlgorithmCfg(
         value_loss_coef=1.0,
